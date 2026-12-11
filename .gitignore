@@ -1,0 +1,7 @@
+*.aedtresults/
+*.lock
+*.auto
+*.asol
+*.aedt.lock
+Thumbs.db
+.DS_Store
