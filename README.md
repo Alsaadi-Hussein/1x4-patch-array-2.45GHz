@@ -79,4 +79,4 @@ GitHub: [@Alsaadi-Hussein](https://github.com/Alsaadi-Hussein)
 
 ## License
 
-Copyright © 2026 Hussein Al-Saadi. All rights reserved. Shared for viewing as part of a portfolio; see [LICENSE](LICENSE).
+Released under the [MIT License](LICENSE). © 2026 Hussein Al-Saadi.
